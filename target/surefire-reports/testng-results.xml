@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-25T15:47:14 IST" name="Surefire suite" finished-at="2025-10-25T15:47:27 IST" duration-ms="12439">
+    <groups>
+    </groups>
+    <test started-at="2025-10-25T15:47:14 IST" name="Surefire test" finished-at="2025-10-25T15:47:27 IST" duration-ms="12439">
+      <class name="com.sarthak.tests.TxFilterApiTest">
+        <test-method signature="printTxns_With1Input_2Outputs()[pri:2, instance:com.sarthak.tests.TxFilterApiTest@79da8dc5]" started-at="2025-10-25T15:47:23 IST" name="printTxns_With1Input_2Outputs" finished-at="2025-10-25T15:47:27 IST" duration-ms="3678" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- printTxns_With1Input_2Outputs -->
+      </class> <!-- com.sarthak.tests.TxFilterApiTest -->
+      <class name="com.sarthak.tests.UiHeaderTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.sarthak.tests.UiHeaderTest@2cd2a21f]" started-at="2025-10-25T15:47:14 IST" name="setup" finished-at="2025-10-25T15:47:18 IST" duration-ms="3642" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="transactionsHeader_shouldShow25OfTotal()[pri:1, instance:com.sarthak.tests.UiHeaderTest@2cd2a21f]" started-at="2025-10-25T15:47:18 IST" name="transactionsHeader_shouldShow25OfTotal" finished-at="2025-10-25T15:47:23 IST" duration-ms="4887" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- transactionsHeader_shouldShow25OfTotal -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.sarthak.tests.UiHeaderTest@2cd2a21f]" started-at="2025-10-25T15:47:23 IST" name="tearDown" finished-at="2025-10-25T15:47:23 IST" duration-ms="176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.sarthak.tests.UiHeaderTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

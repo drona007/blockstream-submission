@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Blockstream Submission" verbose="1" parallel="false">
+  <test name="AllTests">
+    <classes>
+      <class name="com.sarthak.tests.UiHeaderTest"/>
+      <class name="com.sarthak.tests.TxFilterApiTest"/>
+    </classes>
+  </test>
+</suite>

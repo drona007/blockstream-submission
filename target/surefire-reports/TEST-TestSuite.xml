@@ -1,0 +1,931 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="18.124" tests="2" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="webdriver.chrome.driver" value="/Users/drona/.cache/selenium/chromedriver/mac64/138.0.7204.183/chromedriver"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/drona/Downloads/blockstream-submission/target/test-classes:/Users/drona/Downloads/blockstream-submission/target/classes:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-java/4.23.0/selenium-java-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-api/4.23.0/selenium-api-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.23.0/selenium-chrome-driver-4.23.0.jar:/Users/drona/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.23.0/selenium-chromium-driver-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-json/4.23.0/selenium-json-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.23.0/selenium-manager-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v125/4.23.0/selenium-devtools-v125-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v126/4.23.0/selenium-devtools-v126-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v127/4.23.0/selenium-devtools-v127-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.23.0/selenium-devtools-v85-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.23.0/selenium-edge-driver-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.23.0/selenium-firefox-driver-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-http/4.23.0/selenium-http-4.23.0.jar:/Users/drona/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.23.0/selenium-ie-driver-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.23.0/selenium-remote-driver-4.23.0.jar:/Users/drona/.m2/repository/com/google/guava/guava/33.2.1-jre/guava-33.2.1-jre.jar:/Users/drona/.m2/repository/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar:/Users/drona/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/drona/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/drona/.m2/repository/org/checkerframework/checker-qual/3.42.0/checker-qual-3.42.0.jar:/Users/drona/.m2/repository/com/google/errorprone/error_prone_annotations/2.26.1/error_prone_annotations-2.26.1.jar:/Users/drona/.m2/repository/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.jar:/Users/drona/.m2/repository/io/opentelemetry/semconv/opentelemetry-semconv/1.25.0-alpha/opentelemetry-semconv-1.25.0-alpha.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-api/1.40.0/opentelemetry-api-1.40.0.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-context/1.40.0/opentelemetry-context-1.40.0.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.40.0/opentelemetry-exporter-logging-1.40.0.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.40.0/opentelemetry-sdk-common-1.40.0.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.40.0/opentelemetry-sdk-extension-autoconfigure-spi-1.40.0.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.40.0/opentelemetry-sdk-extension-autoconfigure-1.40.0.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-api-incubator/1.40.0-alpha/opentelemetry-api-incubator-1.40.0-alpha.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.40.0/opentelemetry-sdk-trace-1.40.0.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.40.0/opentelemetry-sdk-1.40.0.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.40.0/opentelemetry-sdk-metrics-1.40.0.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.40.0/opentelemetry-sdk-logs-1.40.0.jar:/Users/drona/.m2/repository/net/bytebuddy/byte-buddy/1.14.18/byte-buddy-1.14.18.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-os/4.23.0/selenium-os-4.23.0.jar:/Users/drona/.m2/repository/org/apache/commons/commons-exec/1.4.0/commons-exec-1.4.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.23.0/selenium-safari-driver-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-support/4.23.0/selenium-support-4.23.0.jar:/Users/drona/.m2/repository/io/github/bonigarcia/webdrivermanager/5.8.0/webdrivermanager-5.8.0.jar:/Users/drona/.m2/repository/org/slf4j/slf4j-api/2.0.12/slf4j-api-2.0.12.jar:/Users/drona/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/drona/.m2/repository/com/github/docker-java/docker-java/3.3.6/docker-java-3.3.6.jar:/Users/drona/.m2/repository/com/github/docker-java/docker-java-core/3.3.6/docker-java-core-3.3.6.jar:/Users/drona/.m2/repository/com/github/docker-java/docker-java-api/3.3.6/docker-java-api-3.3.6.jar:/Users/drona/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar:/Users/drona/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar:/Users/drona/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar:/Users/drona/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.76/bcpkix-jdk18on-1.76.jar:/Users/drona/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.76/bcprov-jdk18on-1.76.jar:/Users/drona/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.76/bcutil-jdk18on-1.76.jar:/Users/drona/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/drona/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.6/docker-java-transport-httpclient5-3.3.6.jar:/Users/drona/.m2/repository/com/github/docker-java/docker-java-transport/3.3.6/docker-java-transport-3.3.6.jar:/Users/drona/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/Users/drona/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/drona/.m2/repository/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar:/Users/drona/.m2/repository/org/apache/commons/commons-compress/1.26.1/commons-compress-1.26.1.jar:/Users/drona/.m2/repository/commons-codec/commons-codec/1.16.1/commons-codec-1.16.1.jar:/Users/drona/.m2/repository/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar:/Users/drona/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/Users/drona/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/Users/drona/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:/Users/drona/.m2/repository/org/testng/testng/7.9.0/testng-7.9.0.jar:/Users/drona/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/drona/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/drona/.m2/repository/org/json/json/20231013/json-20231013.jar:"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Kolkata"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/drona/Downloads/blockstream-submission/target/surefire/surefirebooter-20251025154713508_3.jar /Users/drona/Downloads/blockstream-submission/target/surefire 2025-10-25T15-47-13_241-jvmRun1 surefire-20251025154713508_1tmp surefire_0-20251025154713508_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/drona/Downloads/blockstream-submission/target/test-classes:/Users/drona/Downloads/blockstream-submission/target/classes:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-java/4.23.0/selenium-java-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-api/4.23.0/selenium-api-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.23.0/selenium-chrome-driver-4.23.0.jar:/Users/drona/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.23.0/selenium-chromium-driver-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-json/4.23.0/selenium-json-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.23.0/selenium-manager-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v125/4.23.0/selenium-devtools-v125-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v126/4.23.0/selenium-devtools-v126-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v127/4.23.0/selenium-devtools-v127-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.23.0/selenium-devtools-v85-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.23.0/selenium-edge-driver-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.23.0/selenium-firefox-driver-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-http/4.23.0/selenium-http-4.23.0.jar:/Users/drona/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.23.0/selenium-ie-driver-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.23.0/selenium-remote-driver-4.23.0.jar:/Users/drona/.m2/repository/com/google/guava/guava/33.2.1-jre/guava-33.2.1-jre.jar:/Users/drona/.m2/repository/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar:/Users/drona/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/drona/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/drona/.m2/repository/org/checkerframework/checker-qual/3.42.0/checker-qual-3.42.0.jar:/Users/drona/.m2/repository/com/google/errorprone/error_prone_annotations/2.26.1/error_prone_annotations-2.26.1.jar:/Users/drona/.m2/repository/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.jar:/Users/drona/.m2/repository/io/opentelemetry/semconv/opentelemetry-semconv/1.25.0-alpha/opentelemetry-semconv-1.25.0-alpha.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-api/1.40.0/opentelemetry-api-1.40.0.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-context/1.40.0/opentelemetry-context-1.40.0.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.40.0/opentelemetry-exporter-logging-1.40.0.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.40.0/opentelemetry-sdk-common-1.40.0.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.40.0/opentelemetry-sdk-extension-autoconfigure-spi-1.40.0.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.40.0/opentelemetry-sdk-extension-autoconfigure-1.40.0.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-api-incubator/1.40.0-alpha/opentelemetry-api-incubator-1.40.0-alpha.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.40.0/opentelemetry-sdk-trace-1.40.0.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.40.0/opentelemetry-sdk-1.40.0.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.40.0/opentelemetry-sdk-metrics-1.40.0.jar:/Users/drona/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.40.0/opentelemetry-sdk-logs-1.40.0.jar:/Users/drona/.m2/repository/net/bytebuddy/byte-buddy/1.14.18/byte-buddy-1.14.18.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-os/4.23.0/selenium-os-4.23.0.jar:/Users/drona/.m2/repository/org/apache/commons/commons-exec/1.4.0/commons-exec-1.4.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.23.0/selenium-safari-driver-4.23.0.jar:/Users/drona/.m2/repository/org/seleniumhq/selenium/selenium-support/4.23.0/selenium-support-4.23.0.jar:/Users/drona/.m2/repository/io/github/bonigarcia/webdrivermanager/5.8.0/webdrivermanager-5.8.0.jar:/Users/drona/.m2/repository/org/slf4j/slf4j-api/2.0.12/slf4j-api-2.0.12.jar:/Users/drona/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/drona/.m2/repository/com/github/docker-java/docker-java/3.3.6/docker-java-3.3.6.jar:/Users/drona/.m2/repository/com/github/docker-java/docker-java-core/3.3.6/docker-java-core-3.3.6.jar:/Users/drona/.m2/repository/com/github/docker-java/docker-java-api/3.3.6/docker-java-api-3.3.6.jar:/Users/drona/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar:/Users/drona/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar:/Users/drona/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar:/Users/drona/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.76/bcpkix-jdk18on-1.76.jar:/Users/drona/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.76/bcprov-jdk18on-1.76.jar:/Users/drona/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.76/bcutil-jdk18on-1.76.jar:/Users/drona/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/drona/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.6/docker-java-transport-httpclient5-3.3.6.jar:/Users/drona/.m2/repository/com/github/docker-java/docker-java-transport/3.3.6/docker-java-transport-3.3.6.jar:/Users/drona/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/Users/drona/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/drona/.m2/repository/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar:/Users/drona/.m2/repository/org/apache/commons/commons-compress/1.26.1/commons-compress-1.26.1.jar:/Users/drona/.m2/repository/commons-codec/commons-codec/1.16.1/commons-codec-1.16.1.jar:/Users/drona/.m2/repository/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar:/Users/drona/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/Users/drona/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/Users/drona/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:/Users/drona/.m2/repository/org/testng/testng/7.9.0/testng-7.9.0.jar:/Users/drona/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/drona/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/drona/.m2/repository/org/json/json/20231013/json-20231013.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/drona"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-04-15"/>
+    <property name="java.home" value="/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/drona/Downloads/blockstream-submission"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/drona/Downloads/blockstream-submission/target/surefire/surefirebooter-20251025154713508_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="21.0.7+6-LTS"/>
+    <property name="user.name" value="drona"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="15.6.1"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.7+6"/>
+    <property name="localRepository" value="/Users/drona/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/6q/tdw43x11133bssl4b7xql1280000gp/T/"/>
+    <property name="java.version" value="21.0.7"/>
+    <property name="user.dir" value="/Users/drona/Downloads/blockstream-submission"/>
+    <property name="os.arch" value="x86_64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="headless" value="false"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/drona/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.7+6-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="transactionsHeader_shouldShow25OfTotal" classname="com.sarthak.tests.UiHeaderTest" time="4.931">
+    <system-out><![CDATA[Transactions header: Bitcoin
+Liquid
+Dashboard
+Blocks
+Transactions
+Explorer API
+Block 680000
+000000000000000000076c036ff5119e5a5a74df77abf64203473364509f7732
+PREVIOUS
+NEXT
+Details
+HEIGHT 680000
+STATUS In best chain (240709 confirmations)
+TIMESTAMP 2021-04-21 15:28:58 GMT +5.5
+SIZE 1366.367 KB
+VIRTUAL SIZE 1000 vKB
+WEIGHT UNITS 3999.551 KWU
+25 of 2875 Transactions
+6587550e410fa1815cf180decc03ef84dcddd19478a081097bd2090c5e85b4b6
+Details
+Coinbase
+1PQwtwajfHWyAkedss5utwBvULqbGocRpu
+9.07377760 BTC
+OP_RETURN
+0.00000000 BTC
+OP_RETURN
+0.00000000 BTC
+OP_RETURN
+0.00000000 BTC
+240709 CONFIRMATIONS 9.07377760 BTC
+f4c3f0737be2bd3efbd23212afb174f667d4c30191c0d747dc6cdf1c3b7e059c
+Details
+734f4b76781fa3ef6f8783148407c3b1983e4b395eb8b331ee6335e7651d90b8:1
+0.11437400 BTC
+bc1qt3eqtd73mzu8053n2pnyflzpu8hzq2zlcghdar
+0.07907795 BTC
+bc1q8x4xn0g80axsgt94md3c8weyxytxxmpm77jp7z
+0.03526941 BTC
+240709 CONFIRMATIONS 0.11434736 BTC
+c2cacdc50d8dea64365e87a8b7ffbd7b767cf07ab6bebad591d80922d33df272
+Details
+91267afe223b17aa5f895193a696fc8211ed7b03190eae43795d1cf7b4d0ad4f:1
+0.10691685 BTC
+40b01e075b4a7cc9d2d281091e847af3346bdb5a875e68f75ffde66e887b3835:4
+0.12488753 BTC
+1Db2Ax9xXh8h2VMgL5iJNPohPVRCbNgpT
+0.12769254 BTC
+13msnwPeQxc4YXvMD3bGCYLY99fsmPZE49
+0.10381264 BTC
+240709 CONFIRMATIONS 0.23150518 BTC
+de8f20da13f851ea0b7d408eb44ee93ca6cbe907b17b8c4368d4c053362b023d
+Details
+c3bec8d7e69d4308c9f18040f1d77c602cdcb73c3e4cbcaa66e74614e0b6326c:24
+0.01094000 BTC
+8dd29755f5f3ca1580a4ac163e0326dfdc69ba433048501bfd1839eaf4391bcb:32
+0.01094000 BTC
+1a3330e6b0d7e11e85dab68618a2fcc34e1541f07663bc1e5e4a80040ad4fd60:41
+0.01094000 BTC
+1KhUC2Nk7ADfzNEr4N7wP9H7ainmCid1M
+0.03242960 BTC
+240709 CONFIRMATIONS 0.03242960 BTC
+73e6d5cfca35c00cadca080c2cc3ba13d2a9b0acf51fcc73aade2c52239a043b
+Details
+7074ceb3a34483ec37363e6d9ec6a18cb1af81dd70d1e8143155730a316e16d8:10
+0.50766199 BTC
+1G2QiZoWJ4mHyaSd1ie6QVrhMPr8egURdY
+0.00682431 BTC
+1LWPUBs8nk6sRwoWXCdxmuQ1XTQMiwLxzv
+0.01600000 BTC
+3KqtMUXRaeiJZRkujyLvMwTfWzWBEfH2ry
+0.03515822 BTC
+1MA5mmLmpXsCdaJDtiKZzPUoy8y8s8ZXNM
+0.00372764 BTC
+1nVG36WqNcgSJSNDQe5tohRhM3LnkF2v2
+0.00010000 BTC
+12JvAV6ovRhy6DRBQzUKcoMw3BvbBBnvQh
+0.02261728 BTC
+15Z32GubZZCKqQKJoiD8Egu6Lzhxw1w9dZ
+0.00761055 BTC
+164bcMajV5rdD82zHN1UU7osjHxvAJyiHh
+0.00186051 BTC
+1J9UR2bZwWY1UXf7Gz7KUtGchMEah4ZnEv
+0.07542574 BTC
+3Hozz76SuWNYTDPU69vTm1wVwPK8SkaWAG
+0.04425056 BTC
+1CUTyyxgbKvtCdoYmceQJCZLXCde5akiX2
+0.27408718 BTC
+240709 CONFIRMATIONS 0.48766199 BTC
+55eadac04e69b63cc97971bf5c32b983911e422963e1fe1620590520f654dc1a
+Details
+ba9b527f5374764c29c157eadfb5c8dd15ac69340099d20baa19aafa0c380221:59
+0.01410242 BTC
+ab26a5c7d57560a84d12ba126c2fdc42f1801181060f18e3a87ebe4ac45147ee:11
+0.03258901 BTC
+ab26a5c7d57560a84d12ba126c2fdc42f1801181060f18e3a87ebe4ac45147ee:1
+0.00061590 BTC
+cca6a4fa91ce88e7f29e5a2da2a130e2133bf98aeac2deb5cea0598082caced5:0
+0.00148048 BTC
+a93ac47b8a546191d5877516e2d8cdaf1bef8b58f6a07a671e6a2e1b2bda02af:32
+0.00126347 BTC
+6e8c009dd4d15ecb86533ef033fee796929a1122db8a423f214f651281a4878c:35
+0.02807534 BTC
+ab26a5c7d57560a84d12ba126c2fdc42f1801181060f18e3a87ebe4ac45147ee:7
+0.00718307 BTC
+625086d63d0916b756652867bbeb2d592c77b2779144bdb01b4d2ebe70a30aac:26
+0.00809925 BTC
+bf3e7653874a237985f524ea27f78cdce1b0ba8880d0e1577cf7555661a6216c:41
+0.00262698 BTC
+7fcc772c069d8cfd697199a74d0b699d3aa22c078e7f00a573f25daa5aeca6e1:0
+0.00077006 BTC
+ab26a5c7d57560a84d12ba126c2fdc42f1801181060f18e3a87ebe4ac45147ee:3
+0.00323347 BTC
+47ea9c2c313a7522c8de9e0d0fddf5f55092216313ffa2d786184c8f7aa1d89a:81
+0.06453957 BTC
+ab26a5c7d57560a84d12ba126c2fdc42f1801181060f18e3a87ebe4ac45147ee:6
+0.00545232 BTC
+15a23af99421d4a5ee336ae16d61375c9b9623976b5ae831ad6bc0683d4aba30:0
+0.07208851 BTC
+7b2c87bfb579fdb8361616a78e92affa0c0b1c500afc4d9ca0a27dc38b647b4c:39
+0.65950000 BTC
+39dk7jM6HzQ8aYr8CwC4XSTNke8kXDJaQY
+0.53404306 BTC
+147wu1pG8q5BpKGPqu88DxWBK8QyV2rALK
+0.00453864 BTC
+3GApuUpf1v29DU9K72dQGQ258THRn4EtPv
+0.01009416 BTC
+13Wc3hw68X2BZs7m4SB4yRxjgd6gdJxZdh
+0.02475829 BTC
+1JkFE87iG93dnkrjcJnJRAvydPh8WX6mVT
+0.10000000 BTC
+bc1qx3g4n6pzk2dfy4uqk9jf8z07s2sd7zhay8m82c
+0.21079938 BTC
+240709 CONFIRMATIONS 0.88423353 BTC
+cb0054d27adfe9e80542bda9300ca10c536d15d482028484da468c2f256cbe43
+Details
+6407aa53474b9a92c32c6edf7dfda70b307dfa6ecd5a5c1c2dc9fbcb6a89a825:8
+7.98147018 BTC
+bc1qwmd53lzup03yvhm4n0ky33tckrvr67qp25r5vg
+0.00430000 BTC
+3Pg9PzU4e6ykVz3WeJfLAJ51Zp7o5CD4WH
+0.00950000 BTC
+bc1q6yjxx2067nshejrzcalxqnam2sqlxfuzlhljpr
+0.06776173 BTC
+1Gyw1sUSigxeCA7sGQjDbb9kSUqSHm7vYy
+0.23149578 BTC
+bc1qfvu3hchd7zvzjdfczml28vcpjtz0p6tsh5ypz5
+0.30109939 BTC
+17A16QmavnUfCW11DAApiJxp7ARnxN5pGX
+7.36451432 BTC
+240709 CONFIRMATIONS 7.97867122 BTC
+b760d55520b76aa880b4bde43d28b0abc27535be58bb074e24678f0da39051ee
+Details
+47ea9c2c313a7522c8de9e0d0fddf5f55092216313ffa2d786184c8f7aa1d89a:54
+0.00845929 BTC
+3GMp89DxDtHoE86q95zQNL1cwraMN25WPm
+0.00770000 BTC
+240709 CONFIRMATIONS 0.00770000 BTC
+f985a3d264f34e42724987267ef3bfb5b110ca6bfefc9ccf7d9822fdeeeabee2
+Details
+5d75f716ed4adbbfa27b1fb7cc0c523505a44ad0bf335204ff4c11db653b4b02:17
+0.00862183 BTC
+a028d0ee55619c0b3ece079301656140a43fad781525f767a15144d1b294dc0f:47
+0.96012355 BTC
+835a6211b19e58c1cd7d7bcc5e755f4f205644eb5b9dbacbbc421c7913c1ba6d:1
+0.00283365 BTC
+1c68539539ddd1f142e7d9d4bec8ee5ce301538611a9cc63bbc73a51890608d3:4
+0.00760487 BTC
+fe199d84770f0d505d3a642312310daf0456623525323a0d4d0573f22fc85ef3:1
+0.00573512 BTC
+2736053e2f2dde287458ce59673db8e7012ddc2ad15494c3603c51c1170835fc:73
+0.02616653 BTC
+ba7e346d975e85ddb326648ef4b6528b67428522cbba57f398dcda612f7899fc:51
+0.00000547 BTC
+ba7e346d975e85ddb326648ef4b6528b67428522cbba57f398dcda612f7899fc:141
+0.00000547 BTC
+ba7e346d975e85ddb326648ef4b6528b67428522cbba57f398dcda612f7899fc:346
+0.00000547 BTC
+ba7e346d975e85ddb326648ef4b6528b67428522cbba57f398dcda612f7899fc:393
+0.00000547 BTC
+ba7e346d975e85ddb326648ef4b6528b67428522cbba57f398dcda612f7899fc:474
+0.00000547 BTC
+3F8iKKp6AXaSbiFQkC98G8hiACSgt2tWsg
+0.00018123 BTC
+1CefStMAHrUqZuUxnVGvKPu294W25Nrymh
+0.00852570 BTC
+14HY6UtXMMVwr3Hv1Pgi29B1fxzWAo2Ws5
+0.20206653 BTC
+1Fx2BKJFBEFy4CaxHJMDX5J8QxRbkEDxvq
+0.11651743 BTC
+1NEkBMk6DDi3RjhoX2fr5LGPaQzz5dwCXb
+0.00125201 BTC
+1BB4c9WUgDKARwTLxq29FQGLgv2mXtHjop
+0.01401323 BTC
+1745HYqN51X22A9YiY6NadjUCu5aFvRvA
+0.00849418 BTC
+32k6n9cuzcpziBirdAXvNGUvF9ZgvvKzFg
+0.00445419 BTC
+1NmdfwKBeJcSGmEfe8vDfkQTW6S1LAwzZP
+0.00894093 BTC
+35EUKbXp25bu896DnTTDnQwVmwW2STDViZ
+0.00608018 BTC
+3CWjP1PpFoZsqRDzzjcSmw9TXgFubYRUne
+0.01116162 BTC
+12iBzcGrN2Lv3U8CTAyqAaM8rqiModsu6R
+0.05047032 BTC
+3Hk2a3kim888h7dfRdeJMLCCrFGtfDnyyz
+0.00273414 BTC
+37b3RY1YrPDDp3biP5u77d5asYSy27wBCs
+0.00202098 BTC
+3MYCj3fqqpVY3jMPa3mrmqFPUgwaP56zum
+0.00235800 BTC
+1EcJ7J6KSj6s6vWbrWAFnuxmhjVzjCwMNw
+0.03210361 BTC
+1Fs788yY9jGYvYAnGm1HN3hAG3GkakgDoj
+0.02683276 BTC
+3FajZqQZWVHD94PfmBcpP44NL3FZgtpm26
+0.00098478 BTC
+1G24cw24rgV6V1EwBn4LbAgLyG1kff2RYa
+0.00453802 BTC
+3GjiPySukBdxrkPUckG7wXgEvFwBpxtaAs
+0.00530252 BTC
+1LFFvVyanhzprbEwUkzVZ3zVyWRuJmix5s
+0.00051819 BTC
+1NWRSsEvMEadfMGco2NXAm9j4oiF617eSA
+0.01131496 BTC
+3Kh4o7tyGVvA1u6AC2tY2Sm6Hgov9r4Bj7
+0.01708687 BTC
+3Kz7AmpaWxVRsqkEc798ZdR7k29MUbtbyG
+0.00130610 BTC
+1NkhKmYTt6rBpx1gysYcMdwJwviTYx6Mko
+0.00740841 BTC
+3QL5J2kq5XKzWSSsshB7bhfcPhRsp6vgr8
+0.00177943 BTC
+15bDgn8ydrNNpoGrezNmQs23WhcLA2gPAx
+0.01055934 BTC
+1FVQmQXUQxB1YAXJWuWgHgdoFPWqs4iLdG
+0.05094048 BTC
+37HYyVD1YdxcfEnPfsQNaCCzDUHCh5PzKq
+0.00514286 BTC
+121J1YBoGMggmgRPJukn3R1QFRpfNJVemb
+0.01799174 BTC
+33GZ8bep8YYH6nqGsMdTxYwHQPKCnyG6Xy
+0.00635209 BTC
+1FC7nFVGZoHAvDPZ6gHfEMApF2vy2kzonc
+0.00176105 BTC
+1BVErpioqwaGjc9VS499trX5D5F31T4hjD
+0.01239759 BTC
+3Kwa76y2kFhfPHJniwDCtGEujW62tNFvMb
+0.00103928 BTC
+3DyuqTJdWKUECNGFTqMt562dHCN1fZkpvx
+0.00230220 BTC
+351UxXPDaYa3aoCcHME5dfQYvsppMENXDt
+0.00259165 BTC
+3HDa4s7Z9dKUfgf6xyTechb7UXG7yCaZDj
+0.00398242 BTC
+3FgJgkJaN4Xo26Nz8jVQD1WaXJWMVjdMw7
+0.00385247 BTC
+37v7EVCwHNnTQqh4dW8dQJn9JBEaHUpgU9
+0.00333651 BTC
+1JNQzjNGUgHv5vGGYZZRvqcqzRZnq5MKnH
+0.00287223 BTC
+1PvjmALeCfxzKnwC96VTbw8iWiJvAueNtf
+0.00076591 BTC
+3CmFcbKhM7YFLgdiyzyiodg5MppyyFEVmi
+0.00275827 BTC
+3QEtPrw1p26HR1d4xWXSU7DdcTtkefRRJc
+0.00847242 BTC
+3H8QATgbGy6V7nVuLq655f9JzMAJFgJe3f
+0.31060567 BTC
+240709 CONFIRMATIONS 0.99617050 BTC
+eaf13f08b86f068281e11b953b9e96f7ca05e9a9de1b0d6c5fdb1c842a60972c
+Details
+17d140839489f9739425f58081244457a1c317b41221ad1ec157b0b7c86b86e8:7
+1.77444997 BTC
+355bF1vCM62YydW6cLfh5UKXdBjK7JjVNb
+0.00281149 BTC
+3E49EZsh71bNGRRAtCskwT94fhgBBAU4UJ
+0.00469615 BTC
+1MTsYv7sDmxuMcAoJJiR929yXVwCBBBrHF
+0.00500000 BTC
+3JSaqA5W7BECg1juguwrvvWU6D5ZWc4f8n
+0.00595711 BTC
+1PsZWdYPQemRZqoyD5T3jjTiNJPXJofD7G
+0.01043351 BTC
+3KcPac2wRbTRp49A5Am4KpwgiMUmxkXEw9
+0.09950000 BTC
+17A16QmavnUfCW11DAApiJxp7ARnxN5pGX
+1.64325275 BTC
+240709 CONFIRMATIONS 1.77165101 BTC
+58ea7503080fc181338d5c0a78957ba30c667e67d6adfe8a3d5a7837dc655753
+Details
+584922200d47dbf5f11fd4011e0452f7c517e3f5ec91f1423d648a8bb2255bc8:0
+0.03326375 BTC
+84bfa07da1f1e4835358f66e82b6798d1e265286da0b45e692f1473c62aabcf9:0
+0.01156060 BTC
+afb7fa67d5c4604ceb97ebb3dc648ee12f7e176c3d0b4ad313dcfa6c0c2c8ba3:0
+0.00198859 BTC
+bc1qgnun3zzc4y3fclhtukv0y7dcsrr6sm202wavrw
+0.04002125 BTC
+bc1qmptjy963fs690gm2xzzg5spzqecv828x8nre5z
+0.00499130 BTC
+240709 CONFIRMATIONS 0.04501255 BTC
+3acf7f4bc8f0cfeaf06fe0c72bb0cfd0edd201a940990beae8a037868cd73504
+Details
+5074236412ea4c650a37fed1fa62cb37cf4b3641fa05090ac51d3ae8c61d211c:36
+0.00443200 BTC
+3H7vDBW5cMaYHUF22LTpRiT9oc84fLLGvT
+0.00372730 BTC
+240709 CONFIRMATIONS 0.00372730 BTC
+fa8c03a802b1a90bf906f3cfbd6efc5997583292c641cefe761aeb971939bcac
+Details
+08b1690233acb3f2d20847994c75b0f75d998f853b0af37ced4ab46eaf515573:1
+0.00152461 BTC
+1a11d4a8c61f49fd615edb76d30fe51cd25f90bf54721141be9b8fbcfe2a89b1:0
+0.00152461 BTC
+f1480ac25d215d8e59b88cd4db725613c277bbe7d9c33a56a339290971d9305a:0
+0.00152413 BTC
+0bf613ab9258b810e83e8766878941d1e19501b78943cb991702609564c4650b:0
+0.00152394 BTC
+cc0e15cec63cc59c8821d45cd23769f7cecacb4471317c4497bd8a24d32153ee:1
+0.00152365 BTC
+4b6850eb22adbbac8d8456dbcaa0e4d2ff2753a882770acedaa6bb12a225b72a:0
+0.00152329 BTC
+03cc1bdac4ed9091037de20e5994e9e421b9560e5cee547073161ca8848f414f:1
+0.00152021 BTC
+cf5ba8ef7efe217607b8965eddf021f5b1199c67c6516df30d720b7c3ce8368a:1
+0.00152006 BTC
+8ed8a650b40dec21fe86d42e571897dfb6ebfec8d49c670da0a66a2f99bfdd2d:1
+0.00152000 BTC
+5a006253ba96b0a41ce83947b67ce2133a4d88b9ac9b3f71c94cb6541a0d7e8d:1
+0.00151961 BTC
+a9294fef09c023e2d613909754bd3247e97325d7dbbb5b756d6d010632c591c6:0
+0.00151935 BTC
+bb9441efe40f5041d52b1f93444553f6e3914996a9d42acefa6f11e8bfd4796b:1
+0.00151899 BTC
+17e808020847eb3192943003d8eca0c1c6b9a1bd44cb301ba2cc4271f6d626b0:1
+0.00151879 BTC
+eb41c2b94747d29891a5a4442e1541c5c2d2efe77e37c80132232523974eac35:0
+0.00151788 BTC
+fd8e4739c962704b0369f4c523b1237cdd6d2acb610edcd37be2301af3ec5799:1
+0.00151788 BTC
+7773feb08231ac35ab186637d703adfa53a292443fb9950b349101a7d39f1099:1
+0.00151777 BTC
+f9b3ad482c8fca87ce7a6eb4ebb08c4cb82c7059c3587af50acf5b4964cc4720:0
+0.00151737 BTC
+34f38adfa9c7f7e0158039c4e4b9a2c65192c0f988440d8530325b15726397af:1
+0.00151725 BTC
+db364b9bcfa0a51339a7553c61f37f1589759b02d313d9854305c372491a93ab:1
+0.00151678 BTC
+efc1faa6562435c000cb01e1aa5f674c4cb857a74f28736404c5f3716d3e7f34:1
+0.00151665 BTC
+3a701b8329b7679dfeb023166ec9733c7710cdce4ae5fce9ad811ca2c7cd9e98:1
+0.00151662 BTC
+c8d8c14b75dbd561551c716d1920ca6e8483f78dc44bdf915a0a75c66077f11c:0
+0.00151641 BTC
+0f9de5d0468aff8fe023047cb52670c614be1ebb92eaa94326a3ad239dfdfd2a:1
+0.00151604 BTC
+77a263ee35a92b770f24c94e3d02798241a6d86db6023f445522d16eaeb12355:0
+0.00151604 BTC
+52910a79e72b3bfba9137ee28c42b06144a8488457ff1eb6bab51fc23a7496ec:0
+0.00151575 BTC
+bcd9a2682fdb659b38e22ddb6d6bd303b16feeec41dc5d5d268c56623325229f:1
+0.00151487 BTC
+8f20437a2f6f3b2b4a0caac5f29d27cfd2fc427766c06c598ca5e933650648c4:1
+0.00151466 BTC
+88f25c0cd80a620f195e4991192672d21e7ddd4ab3e61668b3b41c1ddd3fa03f:1
+0.00151463 BTC
+af1347e02f525847ad0a8751c7c057b27ee87f9c2032a3792f59220f46cad30c:0
+0.00151451 BTC
+4057ceaf5a8672770b1a1dd037e4209b0191b7fac894cfd957fc2b4c791dbe58:0
+0.00151434 BTC
+93f406d1001a781470595175ad00a37e54fd6cc28f251bad9c1a63d98e5543ff:0
+0.00151415 BTC
+402967be44dab2f6f46ab4d452f6141803ed6bd7baab36da891dd47a1a21fd16:0
+0.00151404 BTC
+64327a5997f099300bd6b8718d7f93eb58623186c0f37f4fc95a6864b0f0b9ac:1
+0.00151363 BTC
+77f77f91ef86e76f3b40df09e29615a151809802b1da41e0be6b57dbed9ef527:1
+0.00151269 BTC
+3dc522a2c76e347e08dfe8fea137e09334565fc94b2e94ceea6c186241344de6:0
+0.00148428 BTC
+bc1qhhy9g6q7zudjrlf0uegk799dhjnqp602z6z0yt
+0.03222000 BTC
+bc1qssqlng2uw942cmeef9fzxrupqdm7yruzpvjte6
+0.00574280 BTC
+240709 CONFIRMATIONS 0.03796280 BTC
+ef020113d2161d25643acf9fa83d5c102f2cf7aa2a66bafc4de33dd45d3ab1e5
+Details
+4447127409753b7c5172d7a93bf331a5f26536548ef6a882efc7bb3ad0e46e47:0
+0.09718099 BTC
+7f938099b90e11f370bde84ff9b9159808586e1d45708348b66b6681398dab4b:1
+0.08550000 BTC
+ef24f760f93e921074b7d2281d8cc20d1699483a6cd57ad035389d2d2f56dd54:0
+0.08550000 BTC
+3f5cdb312a1903cec71bb73dcfce0926ef2f535a14945a8cb2b879cd4d9e8a66:0
+0.08550000 BTC
+42cd78998307a607c1b3dec8c2b519e42d357d505f25a13e88b080e33842b387:1
+0.08550000 BTC
+d0d2077e1408498304a3caa43dea061d7e894b78d0b7ff91bbcc27a890101dda:1
+0.08550000 BTC
+42a2bd335a46552ba2386a0bb313272e1c75147ccc9725beecea64803f8d6967:0
+0.08500000 BTC
+289f9cf653f601c90019f8e2f22f2d6bd854c2c7795a4b82f897ea729cfb08b3:1
+0.08500000 BTC
+dea58ed517312b5820bba6dc5bfd7e0621e653bf04502a75a7a78c79b80a7ec2:0
+0.03311988 BTC
+dc81377dc1430092a442bf54333610580b3177ac2439089ddcb92c1bf1df7f97:1
+0.02500000 BTC
+721ef935009546926437d26c43e6e96093e6cf69ea8ce72508d7b0a446c8cfb2:0
+0.02482014 BTC
+a4aa34046c78e6dc31bc708f7058aa155f9b907777898bfde3b8cdc9cceb8082:0
+0.02400000 BTC
+fbd696e160bd8314e41e2c8a4d60dd133fc7148e48a0c103a05d2bb2211db6c3:0
+0.02293165 BTC
+71d49e72851e622f07dbabe74a56a418b7f17b1e6787947ca4e8ae231df44b53:0
+0.02054338 BTC
+314d511eb3995b6be21e9a0215194a0912d5d0b3b8afc6907cca8a85fe918da7:0
+0.01798570 BTC
+9641cd8fa6f34db17e025600fc95febc82596cd27160852d1dababe1f4b179ef:0
+0.01733291 BTC
+69a11f3d28467679f4b5888623f2779703818ec15cc5bf41e57aee1251731a1e:1
+0.01700000 BTC
+b5ec5feb5a404d5d1cb89e2de283ab5d9d2a72cd91e096531c1262ac6a2d333f:0
+0.01600296 BTC
+35a37a89749596ad5ee1e798e0f1755c3a8034cc048e5269740b2a200ef0b7d0:1
+0.01555555 BTC
+400d585ffc3cd2068a4b934336b0237ebefe0be719926ecbfb1545738c490895:0
+0.01447782 BTC
+3b47fcccf3936ba6b9cb36219f2825fad528e5251d2db8e797aecd742a137cac:0
+0.01337993 BTC
+1ae65ddb480384f5f6fdddaee8135a25aee641f959596372e82b83286fa68b0d:0
+0.01325979 BTC
+bd47e3e1f81d44a1c001baabf5203dd01d5f62aa5ed217439c68b53ae3fb4a1e:1
+0.01083324 BTC
+6375b0a188e5ef065d0b97f5d36bd432978e54c23b3fab4f82e27dababd8a82e:1
+0.01079747 BTC
+e84b52536bc5a7f1961262c288b811adca8dfff306f803fb013ca3985df4021a:1
+0.00900323 BTC
+2e5626500d0dc13616ca125bb9f2c39b1a7215fe33caf8a19093bc85babc4a2e:0
+0.00873548 BTC
+121be2b883f2eca1f8b27ae4914851bd66ffa77512880907b29c5bb6d4293210:0
+0.00818872 BTC
+6606ebac877675a2989a8f9a6a4d10736f733dac8eadeaa06452597621552b85:0
+0.00816335 BTC
+e02c47a61bd64427497bcf0edaacff5bba8cf2bce1f73823b16a62e161879b55:0
+0.00814038 BTC
+70a925af94f6bd82c9b6813d27bc3c0827d568317c5b191dfa5f8d6661b436e3:0
+0.00795794 BTC
+30623afac3cf22c220911bdd5573bbc2dd59297b88c1d8b7af0c70235b04a3fc:0
+0.00759594 BTC
+6e440fd87fe1feaf87e140c9d0cef1ee4b7894aa761ff18ae579c2d3b9eeece1:0
+0.00650772 BTC
+703a2fbc1513ba3bbeda127dd7368783cc96994e709c18896f57e20f044a7fd2:0
+0.00621595 BTC
+5cd0dff6f25e63fe746c0ba7f5ad54ca9bd0ebfc7cac30add80a0266a5f419b1:0
+0.00543087 BTC
+018268760bfa89a2ac5fd0aad89973021c4b0c72263c90e6783322dfacda281d:1
+0.00540115 BTC
+5d71b2a6b1c33c2a1a2c999020579bc9832858ab24e92d470d79d71ecc8ce6ac:0
+0.00491608 BTC
+939589359299aed411b8fabd619241f0d4676832705b2c17b0c6a6b1ff92b758:0
+0.00481878 BTC
+4715d82708af1e2c94c14a4d4b987fe8580649824665635fde67761aadc4055c:0
+0.00480322 BTC
+86203669314cbbc4347d9b842f0f714b4e76eb69bc256bb6a65685aae3afc81c:0
+0.00465498 BTC
+d60e77240f5a097cf4f0054aa33e5ec7ae64cb72404ea3f9df1aa08085984847:1
+0.00450059 BTC
+129fd720a03d4de3464999680afa0bea7462fcffc558d0a1fc8a6d722626a94d:0
+0.00446509 BTC
+7fb443f27b96d8a097269bb316482d7717856794932ab1ccafa0b4bb61e1ad6a:0
+0.00404352 BTC
+a18e86e9d201860c89d077e2fa34f16b7e8c728251eb3e0e934ee0f45b51ca41:0
+0.00402346 BTC
+3be70b1cc3353ceccc8474547f792bfe9555c36de7ab2f4c175f6e1b3e9bb2a5:0
+0.00389134 BTC
+d0c2708a41a785c47ab1e863100f6b7a3f202cc059991d9f5d74c92e9a72d331:0
+0.00386895 BTC
+d088bdfefe43255f273d2fc4bdf7713a40bc5b010a4a804a7458df5daf27072e:0
+0.00385220 BTC
+7b246fc9a5e8f47fb0342e9c6066773752c4483de3907670c600c1048f89742d:0
+0.00380720 BTC
+ed847c981839a59a6833d3f8d5d1bbc6462965ebb7b5e19706709d35536ec66b:0
+0.00379967 BTC
+e320a792b6b1955bb7b3ca77fd0d3a5e51ec39219868b83d25ba8bd47f55a2dc:1
+0.00378778 BTC
+9665c359010793abe3bcc3b459d0500a890309966774166361e7e4af57d38bb6:1
+0.00376735 BTC
+8a7d9b0e24a12560e213e9ac02ae4209ae154e28aed84cc1c03a6b07b115a170:1
+0.00370000 BTC
+2f9fe29004710319439ee64f660d6ea07567d58cd88f25ec9e059750a12b1a52:1
+0.00361337 BTC
+be50bcc0ca19d8e0947b7764450b1f2422291fef49ed3acaaa4a168643ff4d76:0
+0.00357899 BTC
+276d4e1280c51bf4f1ff663008a8629254a97bd0136a6cd40adb8cca2e29a6cb:0
+0.00348983 BTC
+51c9b4dc470186ba387f6abfbb8a5e941e95140c063bd902ca03e2ee8460b2cf:0
+0.00316563 BTC
+3db5cfdd4779697f3364e6d3bd16f87ee086a75a8fbfdbf493d67f64c1304747:0
+0.00305347 BTC
+811a5e387aa8308c98a8858f2592694b11211fecd54b2a2ed279a7a49f117e2d:0
+0.00302714 BTC
+480b70b2757908bc532b699e587d69542ce58185d7e5f71b24c11241d1d10515:1
+0.00300877 BTC
+9ab307504a5d95bd1988caa1fa04f4879d8c427f17ff318cdc16a70d16c53a4d:1
+0.00300000 BTC
+dba7fa8160811b7e63231714fe63980a5968195314e3f26789022fb6aeec79f4:0
+0.00299063 BTC
+91841968c8635f4be80981568f46f5fc107cc528173e21996e58742110cac77a:0
+0.00278701 BTC
+845c6df0cb82ba56cd00bd77f105a40608f16a4787ec56ce8b6f5972837773b7:1
+0.00278036 BTC
+20233390407c98eac7b96fa464556ab0ecb08a5310da7849137e70a5d5f365bd:0
+0.00276312 BTC
+bb9420e9e030658192986b9b0e676e2287377576a3f6bf867e4307b2b09a9b60:0
+0.00275650 BTC
+c23206caa611471a4f21ae7e686888e1719144ea7177e54c445475604a9edb5b:0
+0.00270243 BTC
+1c3a6870fa19014fa82f68660455fcdce90c8f8c1a95cd2cdf80729418202fb4:0
+0.00270151 BTC
+5433806179e5a8ac586bdcf732664e25ec304cfe001c3e8ac19c185ca20d1f6f:0
+0.00270080 BTC
+adfd5b6d57be8c0fbccd4e131a69603ce5c8ac7cba136063864e56efb6a3dd0f:1
+0.00270000 BTC
+b0092e483bbc6a922281df2f6d64af68aa96d9b8dd94441c45407d28721aeeb9:0
+0.00267945 BTC
+e6cb44734b06e3d657514151b55770770ddfdc4785e6e0db0782b90761d04544:0
+0.00267420 BTC
+460609a4da7e10e2f90ec6c0d2037740219379e34aa21617cab2b369eb05814c:0
+0.00265607 BTC
+7daa0ed4c4e55a089a39cb048a60d1d7155dd68e393b747c46dcfbeba820f0c9:0
+0.00265153 BTC
+d7bde17dc0593c9f22f48df7572067da70c46a2f9aab0b5ed224fc6a4937af79:1
+0.00265059 BTC
+22ed0582fc2966c66006668e4c55a08b767cfaa6beba766c0e6a0662489477d8:0
+0.00262822 BTC
+c78aeef8c3ea18515a0a87f9e86769dbf73a09d3c989a4d3d2cd868917437c4a:0
+0.00261562 BTC
+3e0ed9c77fd39a28a8062b2e88123a36eca091c6f1a09c7bf762d420993e3c56:0
+0.00258961 BTC
+b69812e96faee8d5cf1887cd1c0b05908ffac3b974fdfa04bbe01abe79b776a7:0
+0.00253754 BTC
+3ee920b9e4a89761d385a848be8bea209edfc22f136779371673be16dd4c37b4:0
+0.00248491 BTC
+4342217d5cfe6f97f8269bafcde8522b758bdecc5960f32814b77fbf6c3fdd81:0
+0.00227741 BTC
+baa8c2785b5a89d221bba6d4c17e7b14bf008bbd0d92b3d0e303371ce4063ae7:0
+0.00225721 BTC
+28218331d54d7566edd2b28dcc2cc34f28e5f12ade7d0df4c4060ebcd51494ba:0
+0.00221310 BTC
+5e9825a680bbebaf217c0217cb2f8f3f4824c08836e9c64e10dbfa4804e31c07:0
+0.00216099 BTC
+8257216f4a441e96ae21f67ee2f3bc67b187dbfe99db07ed92bd1acf16212f18:1
+0.00215716 BTC
+9698c20205ed7711ddcc1479e97176835a4ea50425c21db26d4b5778a0edfb12:0
+0.00213129 BTC
+b627690db8aeac9dfa249ee52667aae341c42fa1d1bd5c239df6bc4e18887a84:0
+0.00213014 BTC
+43cd3cc0759c5dec340f50a866c09d0bcf3b31224b5c0415130c29bba8700b66:0
+0.00210934 BTC
+4126b0590c2a83196c7b6343ef1c78cd9a08f5276d23c35aa506793ff43b77df:1
+0.00210530 BTC
+7f97870568dcf67096cae74f220348db17201c66686dde82d6a30756565964ef:0
+0.00210281 BTC
+adad18e7b872544171609eaa2ed31a2acf93d897948cabd2d7d35ee7f6ab2bef:0
+0.00201106 BTC
+269dbf3e5397d88702c8e1a15513ac2dc83f727a26ff3424f5c580b9744d854a:0
+0.00200698 BTC
+49126de0f39cef5ec50ee69099a58a354ea5e2f3e9d06c85ca608ce6ef19efe3:0
+0.00200665 BTC
+d039c2345b20029b274b834b372e5d2f01ec742d11215b585fda023b4f365423:0
+0.00200000 BTC
+2cb2c063997b58f7835d6670657916e31fa6fc760f4cc5f7aca9693512e26377:1
+0.00200000 BTC
+0e69dea616a18df2992af9c35895c660b278b6901fa61bc10c3d4b35311444a3:1
+0.00200000 BTC
+b3ecbaac26098c058b3351d0d7d38573a2adf035343f4074ace28ed10a0d76de:1
+0.00200000 BTC
+25ea45e8eed4fe7de10fbb2d77251fce5b45086c2fab45b36fe5050b98746fbe:1
+0.00198595 BTC
+f7470a6208e76e45f709fc163361a24f190bc1e796a0a2a01fc434bfd02ff827:0
+0.00197731 BTC
+dabf04be607f3f1ba93d511436bffdc4f14d181893b1aca19a0c2f5fa77d3d9c:0
+0.00196479 BTC
+247cfe238140787ad0e43f87374b2f661700fa134db9beaedb06a2d18e997189:0
+0.00194276 BTC
+66e78104792a553521f99f252fb54a591171c7bed7e64335b14820a68c6b42f2:0
+0.00193359 BTC
+2ad5b8453d4afd3e73fe9f738296722805b11853610f381a93c2c5255eb19446:1
+0.00192794 BTC
+483e5c8693e54d5ca655c2730879eb1005dc2ea5b1a2188fb3669201fd06357d:1
+0.00192258 BTC
+b6d328829ce69c0fb8534e5000a9df959f31daed00c94aa93489334871d6a2bc:1
+0.00192090 BTC
+90bac0490486f510c61f29528392dc784461c712529049f20cc4471a43168b65:1
+0.00187369 BTC
+54db3eb72b62eff43abc24de34a4de6227bf583fd794bb206666c04bea6c8ebd:0
+0.00184327 BTC
+dc71b3f182991c128d9a0ca4b717646ae0f371e783627d03e51f68cde2261378:0
+0.00183524 BTC
+68b0d0fb927b1e620ace8cfca55666adb14e85d1b23e072b5f87a8c298331809:0
+0.00181829 BTC
+ae28126af2dfd9de26a8c861c0642b1babe7bdde408b409e772243bf9099749a:1
+0.00181709 BTC
+79683eeb007510c3c4e4bb7b6545b25e31ebf5dedc3f49d4d318d65370991d59:1
+0.00181034 BTC
+191b2196e015fa66a2d8227ae7f9e3ec16a76bb8095cf3ffc413270a89308353:1
+0.00180000 BTC
+ed69ed9b9ed633d43c840e252838f96218dd3575697ac6ad3ffddfbacd34f563:0
+0.00179995 BTC
+2cba1dcbde1612e1521a35a619fe7ab032b79d188c9dfe3a6eb13f80f9268c45:0
+0.00179924 BTC
+519c0d96618b7c84b10fc5a540a030564623e0d1066ad8802e62456d48760bbf:1
+0.00179270 BTC
+8200daf190dd8a6af3ef50e8314d286142714d56852ea25b42c52112b3598ad8:0
+0.00179013 BTC
+f7094da1225954cdd13ff61c8cbc0e559a82d921d489642556619d28f4b0f247:1
+0.00178740 BTC
+73f1a10fc1da843d21c0bfdcd691e4c99d18cfbf4380298bb2ece4a5b63738cc:1
+0.00177378 BTC
+3fb8c49e2462642479be92537bb44ea196f653469e7ea05cef968e94104b629b:0
+0.00177347 BTC
+e5ba07124560e34092e547226bf357623149c534b5d5eddcd8998a92b7bf0199:0
+0.00177076 BTC
+d48692b86e43595017cbbddfe2585a32abea00b6b97045d2e59d98258b1d992c:1
+0.00176845 BTC
+82b6e625a4b34171ad413e2c9d616e39de820eb6308cdd3740a385d8fda7d6ee:1
+0.00176755 BTC
+f95fdfa3a3bdc32664edc291bb2c35dade702850585302f6592ee5f9df179fc8:0
+0.00175243 BTC
+45caff0e717631479d50e8467da7803c5c3180c7ecbde7cc01b288815df4fb6b:0
+0.00173917 BTC
+1eccd58b0d0f96d7f40a59934582b633d4c96181b72834b211e2c707d9df3f2f:0
+0.00173588 BTC
+73f5540fefcd422aaef788ac3da286db3ad2f499e268c92c668fc3a0378350a0:0
+0.00172479 BTC
+dd03a3bd6143f13d7a3ae3ce3d8404fd728140d75fee92eb6e41a1929bf7b6aa:0
+0.00172279 BTC
+9986d25fa2f59dcd3563b6231064380e88542b5c2da2707fc4f9d431d57ba0ba:0
+0.00172200 BTC
+865300c0c245b1e2de76d7083759b2727e344da24ad0f1c64290e5721e185c7a:0
+0.00171112 BTC
+57b6f0c633932f176eeaa4499568a15b7e2b9ef6f0327827135a5b045a089fd8:1
+0.00170451 BTC
+77ea0a51a7fed5de0c6f34923a9e277107ad3d518ff40c5178c99dc4d2fc2ba2:1
+0.00169915 BTC
+7766ed1b45242975d741365716d5c24fce7f98360717096e0ae527a4a0188915:0
+0.00166667 BTC
+37dbe73e5a4e0e7956b513db3aef30c2892ab1da00db44662031bafc740e845c:0
+0.00163205 BTC
+fe857e5565d39bad4ed5597f96115082299559258e8fc4cc2c9799ab456a821f:0
+0.00162411 BTC
+cd8934db035dada7e7bcff8681c58997ac8071dac9d20b9a73a43e9f9ca1df62:0
+0.00162002 BTC
+2ca1cf226eb4a2a633ded3d286d6ed6130cd99796decb8f594064063dc680dd5:0
+0.00161331 BTC
+3ce25c8be44b59bfe5a291b2eecf3d6b723797b79b943fb7e90bc05a18e8dc04:0
+0.00160772 BTC
+bfcace051688d641c81e290c4c1fce4ee971032706beff7ab4fc8e75abcb5e04:0
+0.00159615 BTC
+3ca22a662a099d392c06b1a6aeeacf3a71df8f80326c355cc80a6fb003d6ed0d:0
+0.00159385 BTC
+ad91f18e10bb3076a3dce1dfa8743031e3712c3948bd21c48e65d5c6dfcc5716:0
+0.00158746 BTC
+a2fc83817732ad3bc873d85bd4f8156d2017a4a991d69baf1969c3dca343a942:1
+0.00154200 BTC
+02683a9935e6b0df1ea9b4735b59e78fb197d7133a26ddc51a97e170b7573f8e:0
+0.00153929 BTC
+e783e69f8d00701f0f2fd125f4f8ea749083f76fc41f5099801c8ae99695d9f1:1
+0.00153712 BTC
+f4781e34854fe28ac6ef8085230304b8ca1d07a48beabca81e8981ecacc43b8e:1
+0.00153596 BTC
+9cbf09e4bdbe6af266aaa350162652a8dcf367e993d13b6de25458684a02f75d:0
+0.00153525 BTC
+700d6a03854f2bc177e51bd5031a2e55986f68b99093cac2edfe995e35e116ba:0
+0.00153413 BTC
+f91441979d761ecbb752446c47a1f203c1fc61a1179548dc3c5a9468e58612b0:0
+0.00153411 BTC
+2002fc45bf88dff771bf21674396d479cfc50c9390d59ca6fdc20addc7f02028:0
+0.00153362 BTC
+8effb07d728ecb9a68d89fe9e3e6087f73d47a56259c4a9e309a96d09f3fceee:1
+0.00153323 BTC
+b45fc11f8ee4196bdc38e07f849be5eaab3d92abe679a47e9ea53892034f3ab7:1
+0.00153230 BTC
+c01b4695ef761a52248b0afcda746897772852604d99a14eed967e17ac01152d:0
+0.00153000 BTC
+72b02a9fcd9a2b0ee3e20b1dbc24671876990dedb280bc96c127e2a9748721cf:1
+0.00152910 BTC
+747915cc7b93bdb7a560395e63c4e495ce10816703b1cfc0e33d3bdc05bc74bf:0
+0.00152896 BTC
+1b7e798a8f27d4365f2d3eaaf57d55b8a2e9c7ac9518807ed848a7a18d1645f0:0
+0.00152835 BTC
+27ef1ae3c95be9f9203b8ec3209c73d3b4ac2ad4bda430f8f5c38c5367bb571a:0
+0.00152781 BTC
+7ca4e96bc675eed785818f42cb37a343772974e45029f19cec414806bda524eb:0
+0.00152653 BTC
+4cb2624918beced69ef9b646b8f7dc6b70217042322d09b9c7b9af81e88ab587:0
+0.00152513 BTC
+1AwhgUBg7ew6jcCpiun5zJXDmJMqo38HBh
+1.29210800 BTC
+bc1q730ark6we9u59ujxp5lczyycyq6n7rhpk95tzk
+0.00069591 BTC
+240709 CONFIRMATIONS 1.29280391 BTC
+09119fb3c1f56ac80ed49fd4699544a33524e39086fb229ae35cf201865c9e8d
+Details
+9940a42fc8d47986efc4c5456a808d724a9555fd98e404e1e8dac9ed43b97039:4
+183.25947566 BTC
+166smRe7BHgxEeSGSbXejcTne52ACUqg8Y
+0.01627000 BTC
+18LVpkizPEMW5UTB1LT3CSE2mydj79qUkY
+0.01660000 BTC
+13GNzafVy74hYey2Ud4wGj3c2epHR14gg4
+0.03250000 BTC
+1GsxGAykvGqFQsUTQNpexAoJ68WgDazQN8
+0.00440000 BTC
+194ziKbQMhbvb53NVffPbDqii62AwYD4SY
+0.02400000 BTC
+bc1qpnk0shp4jetalmamxcy6vvmrvhhamswmhprlcx
+183.16413486 BTC
+240709 CONFIRMATIONS 183.25790486 BTC
+7fa541dd7fd9032c9af58e26cadd60e19a505a09d9a297476b01be703d090011
+Details
+bf928522e9b4795a6351534f97d44881933cb2fed66cad38476a632f7da928de:1
+0.60631404 BTC
+bc1qh5h6k857pl6mc9zq7mst6fw3gmhv7vl7chqra9
+0.60532739 BTC
+1nXwictD2kmzczYM72hE1DxFuVRSLrL8E
+0.00017992 BTC
+240709 CONFIRMATIONS 0.60550731 BTC
+00a6c0d3d299b6aa9724022d1ef27c3144c06726981eb17e3f365cd4865e31ee
+Details
+8c287b0863fff4b7d26e222d34c74e42fc71fcbef4351c259d15b9331ade467e:1
+0.00111678 BTC
+3PzTYm9ndDnDAPcY5Rj2eqTR3fzNpavUaA
+0.00050000 BTC
+240709 CONFIRMATIONS 0.00050000 BTC
+8ce61c80a9bf8141f8ff5d62eb658e13df7fb9100a2902127605b214b8a5ffae
+Details
+a86bd5f535990171347be3c6c8331ed3382979b5f3269d77f63f8e00f1a4a895:7
+3.42169234 BTC
+12fhTEmozhhZMRoahcRdwffM9CsYpd46Bu
+0.00184000 BTC
+32z7YDp3E31GM6wc5wpPTNEYq7rw66qDQP
+0.00181000 BTC
+3PP7URiDSXRvkUenFDiraf47u2CH1Yu6yA
+0.00053885 BTC
+19u7vDGAv4q27JB5vPbo6qPhLG2gNqqKqy
+0.22006783 BTC
+bc1qg9su5etdnzzgjylmyemys2k3qsl4xkeyrmx53a
+0.06735008 BTC
+15c2PNNEKpuQTuXH95dDqEbs1CPDvAqXqR
+0.03050000 BTC
+1EiJsp3niQkndr2gm5mchLd9WjtPUUjs3X
+0.08444827 BTC
+1EMqLfwDBDeLwX8Cig5DNupcFq218GPPcp
+0.05412852 BTC
+3HWS7SSsaif5XUrjCcjEmTS4Mj2ECGRoSv
+0.11951349 BTC
+3QR5KxqzzmEZHjnJPiHuNNYg5eC1nq6vKX
+0.01260975 BTC
+3LmXucSctHa4WfJQwmqBnJpnSRVar5h7rN
+0.01797000 BTC
+36UwsC6uL3GWheY8rjx8hekCQeX4KpZZeQ
+2.80821391 BTC
+240709 CONFIRMATIONS 3.41899070 BTC
+5018fb3a264208cc4573c5d27f61c89715120e2473049aa752b8d54a4dc421f8
+Details
+fc47d4672da8e35ee7dba318aefa4f7249dfc7e6ac7a9e0c1ee982d08d93e1b0:17
+0.00200971 BTC
+1JK7ozpWu4KdWYL9dANiKghH4eJPZaFD8
+0.00140000 BTC
+240709 CONFIRMATIONS 0.00140000 BTC
+4fb62950fc4156ec2c4bd36f8bb5c125452f6f2970c475512d08f864dd0d6676
+Details
+7a940cf4b47341d6333454a72c19d5a5adb0ece88f84e122afcb43e5f8729ac6:14
+0.00482689 BTC
+3KoaDFuoJkRamyQSyyae46gSAKUAiXZGjA
+0.00423690 BTC
+240709 CONFIRMATIONS 0.00423690 BTC
+d8012522517ea1793f1de315351a2f481389467824042f80e7bd186b10204eba
+Details
+2ad11fd74d4ce45fd4ac07af76883b7d3b320acbe75167e1c11b1c1c4cdb5916:0
+0.00720613 BTC
+15zHSuu55SWkH9X4gQfDDwURCztR7FXC6k
+0.00395718 BTC
+1FiiYWZhGNdX3vbhfVk2hGRm5tBnhUepWF
+0.00206019 BTC
+240709 CONFIRMATIONS 0.00601737 BTC
+f2146ab076d9114908f99ee7b3de38dd043836ff67c586cc839f06ba228f5946
+Details
+65bc25d18930ec985a66584f8dc3898cd5bd0a83dbaa564cc33bcf1ba20c7082:1
+0.19016289 BTC
+1NCgSMCiEuMhKQ9pqUmKKyftkThWUL4v59
+0.00053109 BTC
+3EEJFjZURxShNr2AoJtbfcvCB749yzP7LP
+0.18874952 BTC
+240709 CONFIRMATIONS 0.18928061 BTC
+c803c2f2957008b09ee86df20bcf1a6ee72019cf9c2eb8370fb7dececd06c6c7
+Details
+d1b1a89dfc42f4eda6483cbe556384431b822bfb85f530a1ac12214ea4de5171:1
+0.22882043 BTC
+1LyjvHnYFQQdZx2vTgF6AkJwemmTZkVqSZ
+0.00070582 BTC
+3EEJFjZURxShNr2AoJtbfcvCB749yzP7LP
+0.22723555 BTC
+240709 CONFIRMATIONS 0.22794137 BTC
+a014a759b2fea35b807859d21d99c00ace38dc0fa63b0b58e1a46dbd4996aef1
+Details
+cac2ca75152b22515c3da25f81d3d30b14fe4ce26bb4e7b74bc06f87fc404ccc:3
+0.09057705 BTC
+1FYrosi3puJYhXnEUB9QpEPgsP5LdGEM6Q
+0.00138530 BTC
+3L1p2tUHPwrRN3qgf4Hm1R73e29hFshbnp
+0.08831591 BTC
+240709 CONFIRMATIONS 0.08970121 BTC
+96d92f03000f625a38bf8cb91c01188a02b7972238cc6c4e0c6f334cf755004d
+Details
+2fb7b034a61e41ca11680f4ea25b54f2207afe8e9377744171e53cf79e60994f:0
+0.14063500 BTC
+3GdbwanzHPhSCcTxjPxHvwP1NwDAoBjzsT
+0.13900000 BTC
+3C4NLx9yd31v67akSAESTVmsQyTJYz2DUk
+0.00045500 BTC
+240709 CONFIRMATIONS 0.13945500 BTC
+Load more
+English
+Português
+Deutsch
+Français
+Italiano
+Español
+Nederlands
+Български
+Русский
+Српски
+Hrvatski
+Bosanski
+Црногорски
+Svenska
+中文(简体)
+עברית
+日本語
+한국어
+Onion V3
+Terms & Privacy
+© 2025 Blockstream Corporation Inc. All rights reserved.
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Oct 25, 2025 3:47:18 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Oct 25, 2025 3:47:18 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 138.0.7204.50. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="printTxns_With1Input_2Outputs" classname="com.sarthak.tests.TxFilterApiTest" time="3.679">
+    <system-out><![CDATA[MATCH: f4c3f0737be2bd3efbd23212afb174f667d4c30191c0d747dc6cdf1c3b7e059c
+MATCH: 7fa541dd7fd9032c9af58e26cadd60e19a505a09d9a297476b01be703d090011
+MATCH: d8012522517ea1793f1de315351a2f481389467824042f80e7bd186b10204eba
+MATCH: f2146ab076d9114908f99ee7b3de38dd043836ff67c586cc839f06ba228f5946
+MATCH: c803c2f2957008b09ee86df20bcf1a6ee72019cf9c2eb8370fb7dececd06c6c7
+MATCH: a014a759b2fea35b807859d21d99c00ace38dc0fa63b0b58e1a46dbd4996aef1
+MATCH: 96d92f03000f625a38bf8cb91c01188a02b7972238cc6c4e0c6f334cf755004d
+]]></system-out>
+  </testcase>
+</testsuite>
